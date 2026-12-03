@@ -1,0 +1,1112 @@
+{
+  "teams": [
+    {
+      "name": "União Atlético",
+      "series": "A",
+      "image": "assets/team-0.svg",
+      "id": "d0aaeae7-bd3d-5621-9a7b-a5d29ad6c405"
+    },
+    {
+      "name": "Estrela FC",
+      "series": "A",
+      "image": "assets/team-1.svg",
+      "id": "6a1c25ca-c02b-5b5a-98ec-b24dc3f479ba"
+    },
+    {
+      "name": "Vila Nova",
+      "series": "A",
+      "image": "assets/team-2.svg",
+      "id": "6f3a4928-fde6-5c81-a801-b3394dfd32ab"
+    },
+    {
+      "name": "Nacional AC",
+      "series": "A",
+      "image": "assets/team-3.svg",
+      "id": "5b260c36-1815-54cd-a067-593a89870a08"
+    },
+    {
+      "name": "Primavera FC",
+      "series": "B",
+      "image": "assets/team-4.svg",
+      "id": "23c9523f-69d2-58f5-9f91-a1cebf732f3f"
+    },
+    {
+      "name": "Real Serrano",
+      "series": "B",
+      "image": "assets/team-5.svg",
+      "id": "7f73ba62-36ef-5917-9aed-d8bf56bad43a"
+    },
+    {
+      "name": "Ferroviário",
+      "series": "B",
+      "image": "assets/team-6.svg",
+      "id": "c0af6867-168c-5ef1-bb56-bbae7de6263c"
+    },
+    {
+      "name": "Santa Cruz",
+      "series": "B",
+      "image": "assets/team-7.svg",
+      "id": "e1aad97e-5368-5fdb-aed6-372c7e5b97fd"
+    }
+  ],
+  "players": [
+    {
+      "name": "Rafael Silva",
+      "team_id": "d0aaeae7-bd3d-5621-9a7b-a5d29ad6c405",
+      "position": "Atacante",
+      "shirt": 9,
+      "image": "assets/player-0.jpg",
+      "id": "dcdef0c5-7147-5173-9b3b-440b098b9c12"
+    },
+    {
+      "name": "Gabriel Rocha",
+      "team_id": "d0aaeae7-bd3d-5621-9a7b-a5d29ad6c405",
+      "position": "Meia",
+      "shirt": 10,
+      "image": "assets/player-1.jpg",
+      "id": "75eee914-3bae-5d30-86b4-27d0150a1c98"
+    },
+    {
+      "name": "Bruno Souza",
+      "team_id": "d0aaeae7-bd3d-5621-9a7b-a5d29ad6c405",
+      "position": "Zagueiro",
+      "shirt": 4,
+      "image": "assets/player-2.jpg",
+      "id": "9e0eb233-19b0-5328-891e-7b9417d4559c"
+    },
+    {
+      "name": "Pedro Santos",
+      "team_id": "d0aaeae7-bd3d-5621-9a7b-a5d29ad6c405",
+      "position": "Goleiro",
+      "shirt": 1,
+      "image": "assets/player-3.jpg",
+      "id": "0ca1bd17-a9c6-59eb-9b4f-738d915f009c"
+    },
+    {
+      "name": "João Silva",
+      "team_id": "d0aaeae7-bd3d-5621-9a7b-a5d29ad6c405",
+      "position": "Lateral",
+      "shirt": 2,
+      "image": "assets/player-4.jpg",
+      "id": "97127153-ab3f-5200-b6ce-40b4023f208c"
+    },
+    {
+      "name": "Gabriel Alves",
+      "team_id": "6a1c25ca-c02b-5b5a-98ec-b24dc3f479ba",
+      "position": "Atacante",
+      "shirt": 9,
+      "image": "assets/player-1.jpg",
+      "id": "74c9999a-ee6f-58e5-9e1e-1b46299f87de"
+    },
+    {
+      "name": "Bruno Costa",
+      "team_id": "6a1c25ca-c02b-5b5a-98ec-b24dc3f479ba",
+      "position": "Meia",
+      "shirt": 10,
+      "image": "assets/player-2.jpg",
+      "id": "049851fb-c808-5c23-8ee2-c5a24b50bc86"
+    },
+    {
+      "name": "Pedro Lima",
+      "team_id": "6a1c25ca-c02b-5b5a-98ec-b24dc3f479ba",
+      "position": "Zagueiro",
+      "shirt": 4,
+      "image": "assets/player-3.jpg",
+      "id": "30c5f3e6-8680-541a-a9a6-f635906be58a"
+    },
+    {
+      "name": "João Moura",
+      "team_id": "6a1c25ca-c02b-5b5a-98ec-b24dc3f479ba",
+      "position": "Goleiro",
+      "shirt": 1,
+      "image": "assets/player-4.jpg",
+      "id": "e62962d7-a7e9-5706-acfb-00a0a5eeee62"
+    },
+    {
+      "name": "Lucas Alves",
+      "team_id": "6a1c25ca-c02b-5b5a-98ec-b24dc3f479ba",
+      "position": "Lateral",
+      "shirt": 2,
+      "image": "assets/player-5.jpg",
+      "id": "fd4833ba-3562-5a68-ba42-3b029dafb45c"
+    },
+    {
+      "name": "Bruno Rocha",
+      "team_id": "6f3a4928-fde6-5c81-a801-b3394dfd32ab",
+      "position": "Atacante",
+      "shirt": 9,
+      "image": "assets/player-2.jpg",
+      "id": "436417d3-d433-5c12-bcbf-02193e37fc76"
+    },
+    {
+      "name": "Pedro Souza",
+      "team_id": "6f3a4928-fde6-5c81-a801-b3394dfd32ab",
+      "position": "Meia",
+      "shirt": 10,
+      "image": "assets/player-3.jpg",
+      "id": "01ef8f1c-1a26-5cd5-b3f3-9ccdcfca3e94"
+    },
+    {
+      "name": "João Santos",
+      "team_id": "6f3a4928-fde6-5c81-a801-b3394dfd32ab",
+      "position": "Zagueiro",
+      "shirt": 4,
+      "image": "assets/player-4.jpg",
+      "id": "0e43b06c-6e75-5ade-8ef1-79e15978634f"
+    },
+    {
+      "name": "Lucas Silva",
+      "team_id": "6f3a4928-fde6-5c81-a801-b3394dfd32ab",
+      "position": "Goleiro",
+      "shirt": 1,
+      "image": "assets/player-5.jpg",
+      "id": "bbc83de6-5193-5276-a4de-b2c4135ec042"
+    },
+    {
+      "name": "André Rocha",
+      "team_id": "6f3a4928-fde6-5c81-a801-b3394dfd32ab",
+      "position": "Lateral",
+      "shirt": 2,
+      "image": "assets/player-6.jpg",
+      "id": "eac4a9a7-f33f-51cc-aa26-bcf95efebeb5"
+    },
+    {
+      "name": "Pedro Costa",
+      "team_id": "5b260c36-1815-54cd-a067-593a89870a08",
+      "position": "Atacante",
+      "shirt": 9,
+      "image": "assets/player-3.jpg",
+      "id": "ad566fa6-523c-5456-8232-782e69fe6eef"
+    },
+    {
+      "name": "João Lima",
+      "team_id": "5b260c36-1815-54cd-a067-593a89870a08",
+      "position": "Meia",
+      "shirt": 10,
+      "image": "assets/player-4.jpg",
+      "id": "0f0fc6c8-9147-5c0d-be2f-1acf0a20429e"
+    },
+    {
+      "name": "Lucas Moura",
+      "team_id": "5b260c36-1815-54cd-a067-593a89870a08",
+      "position": "Zagueiro",
+      "shirt": 4,
+      "image": "assets/player-5.jpg",
+      "id": "b0a7a75a-b15d-57d1-89fe-af5fca4a3dfd"
+    },
+    {
+      "name": "André Alves",
+      "team_id": "5b260c36-1815-54cd-a067-593a89870a08",
+      "position": "Goleiro",
+      "shirt": 1,
+      "image": "assets/player-6.jpg",
+      "id": "e4ae5b74-1e31-51b4-849c-88822ed98fa4"
+    },
+    {
+      "name": "Gustavo Costa",
+      "team_id": "5b260c36-1815-54cd-a067-593a89870a08",
+      "position": "Lateral",
+      "shirt": 2,
+      "image": "assets/player-7.jpg",
+      "id": "495831ae-3c06-50f9-8c76-cf07b51f7aeb"
+    },
+    {
+      "name": "João Souza",
+      "team_id": "23c9523f-69d2-58f5-9f91-a1cebf732f3f",
+      "position": "Atacante",
+      "shirt": 9,
+      "image": "assets/player-4.jpg",
+      "id": "90d63e51-3b33-59f1-9783-f9542069cddc"
+    },
+    {
+      "name": "Lucas Santos",
+      "team_id": "23c9523f-69d2-58f5-9f91-a1cebf732f3f",
+      "position": "Meia",
+      "shirt": 10,
+      "image": "assets/player-5.jpg",
+      "id": "a4555d31-7ae3-5dbe-8203-979b86a3fd1b"
+    },
+    {
+      "name": "André Silva",
+      "team_id": "23c9523f-69d2-58f5-9f91-a1cebf732f3f",
+      "position": "Zagueiro",
+      "shirt": 4,
+      "image": "assets/player-6.jpg",
+      "id": "252babeb-d42a-52a7-a64c-8c104273128f"
+    },
+    {
+      "name": "Gustavo Rocha",
+      "team_id": "23c9523f-69d2-58f5-9f91-a1cebf732f3f",
+      "position": "Goleiro",
+      "shirt": 1,
+      "image": "assets/player-7.jpg",
+      "id": "80fec9a7-10d0-53e9-8a6e-5c390cb3d446"
+    },
+    {
+      "name": "Rafael Souza",
+      "team_id": "23c9523f-69d2-58f5-9f91-a1cebf732f3f",
+      "position": "Lateral",
+      "shirt": 2,
+      "image": "assets/player-0.jpg",
+      "id": "d5392de4-5c85-523b-b1f9-3f85cb8972e3"
+    },
+    {
+      "name": "Lucas Lima",
+      "team_id": "7f73ba62-36ef-5917-9aed-d8bf56bad43a",
+      "position": "Atacante",
+      "shirt": 9,
+      "image": "assets/player-5.jpg",
+      "id": "8d536cf2-3c79-5541-93a0-d325019f5d22"
+    },
+    {
+      "name": "André Moura",
+      "team_id": "7f73ba62-36ef-5917-9aed-d8bf56bad43a",
+      "position": "Meia",
+      "shirt": 10,
+      "image": "assets/player-6.jpg",
+      "id": "33ec86ef-0cbb-52c9-a844-ae88c777d577"
+    },
+    {
+      "name": "Gustavo Alves",
+      "team_id": "7f73ba62-36ef-5917-9aed-d8bf56bad43a",
+      "position": "Zagueiro",
+      "shirt": 4,
+      "image": "assets/player-7.jpg",
+      "id": "2faa64ac-e987-5977-b5e3-a9ae2f4b7a87"
+    },
+    {
+      "name": "Rafael Costa",
+      "team_id": "7f73ba62-36ef-5917-9aed-d8bf56bad43a",
+      "position": "Goleiro",
+      "shirt": 1,
+      "image": "assets/player-0.jpg",
+      "id": "6daf440a-cc2f-5ca8-bb77-c1768f960ff2"
+    },
+    {
+      "name": "Gabriel Lima",
+      "team_id": "7f73ba62-36ef-5917-9aed-d8bf56bad43a",
+      "position": "Lateral",
+      "shirt": 2,
+      "image": "assets/player-1.jpg",
+      "id": "727c567e-388e-5a46-b623-0fd0732ee397"
+    },
+    {
+      "name": "André Santos",
+      "team_id": "c0af6867-168c-5ef1-bb56-bbae7de6263c",
+      "position": "Atacante",
+      "shirt": 9,
+      "image": "assets/player-6.jpg",
+      "id": "e563b35d-62a8-51e9-bfb4-0511d1ce29bf"
+    },
+    {
+      "name": "Gustavo Silva",
+      "team_id": "c0af6867-168c-5ef1-bb56-bbae7de6263c",
+      "position": "Meia",
+      "shirt": 10,
+      "image": "assets/player-7.jpg",
+      "id": "707cba78-b473-581b-993f-2b9803d30f3d"
+    },
+    {
+      "name": "Rafael Rocha",
+      "team_id": "c0af6867-168c-5ef1-bb56-bbae7de6263c",
+      "position": "Zagueiro",
+      "shirt": 4,
+      "image": "assets/player-0.jpg",
+      "id": "0ca0369e-e158-5ae5-9939-9428e0d0ae6c"
+    },
+    {
+      "name": "Gabriel Souza",
+      "team_id": "c0af6867-168c-5ef1-bb56-bbae7de6263c",
+      "position": "Goleiro",
+      "shirt": 1,
+      "image": "assets/player-1.jpg",
+      "id": "d541c59f-6f30-507e-9a32-bcd153ce83dd"
+    },
+    {
+      "name": "Bruno Santos",
+      "team_id": "c0af6867-168c-5ef1-bb56-bbae7de6263c",
+      "position": "Lateral",
+      "shirt": 2,
+      "image": "assets/player-2.jpg",
+      "id": "cc31e839-81b8-521a-ae3f-ffe537e661ec"
+    },
+    {
+      "name": "Gustavo Moura",
+      "team_id": "e1aad97e-5368-5fdb-aed6-372c7e5b97fd",
+      "position": "Atacante",
+      "shirt": 9,
+      "image": "assets/player-7.jpg",
+      "id": "547f7c2c-b838-5761-9246-186d8318db6a"
+    },
+    {
+      "name": "Rafael Alves",
+      "team_id": "e1aad97e-5368-5fdb-aed6-372c7e5b97fd",
+      "position": "Meia",
+      "shirt": 10,
+      "image": "assets/player-0.jpg",
+      "id": "f1e9752a-decf-5a88-b814-2f4fc8dca242"
+    },
+    {
+      "name": "Gabriel Costa",
+      "team_id": "e1aad97e-5368-5fdb-aed6-372c7e5b97fd",
+      "position": "Zagueiro",
+      "shirt": 4,
+      "image": "assets/player-1.jpg",
+      "id": "f65b83cc-27b6-54b2-92ff-7478e27543a3"
+    },
+    {
+      "name": "Bruno Lima",
+      "team_id": "e1aad97e-5368-5fdb-aed6-372c7e5b97fd",
+      "position": "Goleiro",
+      "shirt": 1,
+      "image": "assets/player-2.jpg",
+      "id": "20e3a017-7475-5209-8018-d7314d6b6ed9"
+    },
+    {
+      "name": "Pedro Moura",
+      "team_id": "e1aad97e-5368-5fdb-aed6-372c7e5b97fd",
+      "position": "Lateral",
+      "shirt": 2,
+      "image": "assets/player-3.jpg",
+      "id": "452e24ca-051f-5163-a8c9-b6a46a133647"
+    }
+  ],
+  "matches": [
+    {
+      "home_id": "d0aaeae7-bd3d-5621-9a7b-a5d29ad6c405",
+      "away_id": "6f3a4928-fde6-5c81-a801-b3394dfd32ab",
+      "round": 1,
+      "kickoff": "2026-11-17T16:00:00-03:00",
+      "venue": "Estádio Municipal",
+      "status": "Encerrado",
+      "home_score": 3,
+      "away_score": 1,
+      "version": 1,
+      "id": "cf1c6df3-65be-5f61-a88a-aa4d29ac4adc"
+    },
+    {
+      "home_id": "6a1c25ca-c02b-5b5a-98ec-b24dc3f479ba",
+      "away_id": "5b260c36-1815-54cd-a067-593a89870a08",
+      "round": 1,
+      "kickoff": "2026-11-17T19:30:00-03:00",
+      "venue": "Campo da Vila",
+      "status": "Encerrado",
+      "home_score": 2,
+      "away_score": 0,
+      "version": 1,
+      "id": "b4aecb14-d370-5a1e-8dde-601e7aa9c7fc"
+    },
+    {
+      "home_id": "d0aaeae7-bd3d-5621-9a7b-a5d29ad6c405",
+      "away_id": "5b260c36-1815-54cd-a067-593a89870a08",
+      "round": 2,
+      "kickoff": "2026-11-24T16:00:00-03:00",
+      "venue": "Estádio Municipal",
+      "status": "Encerrado",
+      "home_score": 2,
+      "away_score": 0,
+      "version": 1,
+      "id": "7c0cfe25-a6c7-5205-b532-4bf54ff5f2a3"
+    },
+    {
+      "home_id": "6f3a4928-fde6-5c81-a801-b3394dfd32ab",
+      "away_id": "6a1c25ca-c02b-5b5a-98ec-b24dc3f479ba",
+      "round": 2,
+      "kickoff": "2026-11-24T19:30:00-03:00",
+      "venue": "Campo da Vila",
+      "status": "Encerrado",
+      "home_score": 1,
+      "away_score": 1,
+      "version": 1,
+      "id": "580aaccd-b9fa-505a-be70-be3e845adb76"
+    },
+    {
+      "home_id": "d0aaeae7-bd3d-5621-9a7b-a5d29ad6c405",
+      "away_id": "6a1c25ca-c02b-5b5a-98ec-b24dc3f479ba",
+      "round": 3,
+      "kickoff": "2026-12-01T16:00:00-03:00",
+      "venue": "Estádio Municipal",
+      "status": "Ao Vivo",
+      "home_score": 2,
+      "away_score": 1,
+      "version": 1,
+      "id": "edf19c09-5f94-54fb-8d6a-fb597b0c4f5d"
+    },
+    {
+      "home_id": "6f3a4928-fde6-5c81-a801-b3394dfd32ab",
+      "away_id": "5b260c36-1815-54cd-a067-593a89870a08",
+      "round": 3,
+      "kickoff": "2026-12-01T19:30:00-03:00",
+      "venue": "Campo da Vila",
+      "status": "Agendado",
+      "home_score": 0,
+      "away_score": 0,
+      "version": 1,
+      "id": "f4e4fbfb-cc50-5d66-aef1-8dac31ce8716"
+    },
+    {
+      "home_id": "23c9523f-69d2-58f5-9f91-a1cebf732f3f",
+      "away_id": "c0af6867-168c-5ef1-bb56-bbae7de6263c",
+      "round": 1,
+      "kickoff": "2026-11-17T16:00:00-03:00",
+      "venue": "Estádio Municipal",
+      "status": "Encerrado",
+      "home_score": 3,
+      "away_score": 1,
+      "version": 1,
+      "id": "583b4960-08d3-50e5-9e12-b395d046932e"
+    },
+    {
+      "home_id": "7f73ba62-36ef-5917-9aed-d8bf56bad43a",
+      "away_id": "e1aad97e-5368-5fdb-aed6-372c7e5b97fd",
+      "round": 1,
+      "kickoff": "2026-11-17T19:30:00-03:00",
+      "venue": "Campo da Vila",
+      "status": "Encerrado",
+      "home_score": 2,
+      "away_score": 0,
+      "version": 1,
+      "id": "ae86fffa-9827-5567-a1fa-0e32573fed22"
+    },
+    {
+      "home_id": "23c9523f-69d2-58f5-9f91-a1cebf732f3f",
+      "away_id": "e1aad97e-5368-5fdb-aed6-372c7e5b97fd",
+      "round": 2,
+      "kickoff": "2026-11-24T16:00:00-03:00",
+      "venue": "Estádio Municipal",
+      "status": "Encerrado",
+      "home_score": 2,
+      "away_score": 0,
+      "version": 1,
+      "id": "e38568f0-195c-5db3-ba32-5ea6cedd680f"
+    },
+    {
+      "home_id": "c0af6867-168c-5ef1-bb56-bbae7de6263c",
+      "away_id": "7f73ba62-36ef-5917-9aed-d8bf56bad43a",
+      "round": 2,
+      "kickoff": "2026-11-24T19:30:00-03:00",
+      "venue": "Campo da Vila",
+      "status": "Encerrado",
+      "home_score": 1,
+      "away_score": 1,
+      "version": 1,
+      "id": "060ac1f5-dcda-5996-9310-1e01d3ede117"
+    },
+    {
+      "home_id": "23c9523f-69d2-58f5-9f91-a1cebf732f3f",
+      "away_id": "7f73ba62-36ef-5917-9aed-d8bf56bad43a",
+      "round": 3,
+      "kickoff": "2026-12-01T16:00:00-03:00",
+      "venue": "Estádio Municipal",
+      "status": "Ao Vivo",
+      "home_score": 2,
+      "away_score": 1,
+      "version": 1,
+      "id": "99ac69a7-c709-57fb-b8d8-1d0a2c66a3a7"
+    },
+    {
+      "home_id": "c0af6867-168c-5ef1-bb56-bbae7de6263c",
+      "away_id": "e1aad97e-5368-5fdb-aed6-372c7e5b97fd",
+      "round": 3,
+      "kickoff": "2026-12-01T19:30:00-03:00",
+      "venue": "Campo da Vila",
+      "status": "Agendado",
+      "home_score": 0,
+      "away_score": 0,
+      "version": 1,
+      "id": "4a7b370b-4b21-547c-9352-23bac104a6a2"
+    }
+  ],
+  "events": [
+    {
+      "match_id": "cf1c6df3-65be-5f61-a88a-aa4d29ac4adc",
+      "player_id": "dcdef0c5-7147-5173-9b3b-440b098b9c12",
+      "kind": "Gol",
+      "minute": 12,
+      "id": "4d5d259a-9337-5788-abb9-9d143948bedd"
+    },
+    {
+      "match_id": "cf1c6df3-65be-5f61-a88a-aa4d29ac4adc",
+      "player_id": "75eee914-3bae-5d30-86b4-27d0150a1c98",
+      "kind": "Assistência",
+      "minute": 12,
+      "id": "758293af-6b54-54b8-91da-b96d3cdb96aa"
+    },
+    {
+      "match_id": "cf1c6df3-65be-5f61-a88a-aa4d29ac4adc",
+      "player_id": "75eee914-3bae-5d30-86b4-27d0150a1c98",
+      "kind": "Gol",
+      "minute": 30,
+      "id": "3fa35242-0ceb-554d-a42c-aec3420afa04"
+    },
+    {
+      "match_id": "cf1c6df3-65be-5f61-a88a-aa4d29ac4adc",
+      "player_id": "dcdef0c5-7147-5173-9b3b-440b098b9c12",
+      "kind": "Assistência",
+      "minute": 30,
+      "id": "f95ea266-e0aa-5b35-ae17-32383f10fd08"
+    },
+    {
+      "match_id": "cf1c6df3-65be-5f61-a88a-aa4d29ac4adc",
+      "player_id": "dcdef0c5-7147-5173-9b3b-440b098b9c12",
+      "kind": "Gol",
+      "minute": 48,
+      "id": "bab03386-2535-58a9-b835-668cae3adf1b"
+    },
+    {
+      "match_id": "cf1c6df3-65be-5f61-a88a-aa4d29ac4adc",
+      "player_id": "75eee914-3bae-5d30-86b4-27d0150a1c98",
+      "kind": "Assistência",
+      "minute": 48,
+      "id": "989df4ba-914d-58d9-a5fa-9aece82ac6b6"
+    },
+    {
+      "match_id": "cf1c6df3-65be-5f61-a88a-aa4d29ac4adc",
+      "player_id": "436417d3-d433-5c12-bcbf-02193e37fc76",
+      "kind": "Gol",
+      "minute": 17,
+      "id": "6f91d5f4-7847-5e41-bb72-e428b1d3ebdd"
+    },
+    {
+      "match_id": "cf1c6df3-65be-5f61-a88a-aa4d29ac4adc",
+      "player_id": "01ef8f1c-1a26-5cd5-b3f3-9ccdcfca3e94",
+      "kind": "Assistência",
+      "minute": 17,
+      "id": "75d23a8d-e203-57e1-b5f7-47bc20a6a5b1"
+    },
+    {
+      "match_id": "cf1c6df3-65be-5f61-a88a-aa4d29ac4adc",
+      "player_id": "0e43b06c-6e75-5ade-8ef1-79e15978634f",
+      "kind": "Falta",
+      "minute": 32,
+      "id": "252d26e3-3336-569b-bbd0-b75fbb17c010"
+    },
+    {
+      "match_id": "cf1c6df3-65be-5f61-a88a-aa4d29ac4adc",
+      "player_id": "0e43b06c-6e75-5ade-8ef1-79e15978634f",
+      "kind": "Cartão Amarelo",
+      "minute": 32,
+      "id": "6f71dea5-efa0-5325-940c-f1491bf37def"
+    },
+    {
+      "match_id": "cf1c6df3-65be-5f61-a88a-aa4d29ac4adc",
+      "player_id": "eac4a9a7-f33f-51cc-aa26-bcf95efebeb5",
+      "kind": "Cartão Vermelho",
+      "minute": 79,
+      "id": "ce6a702d-5efd-50a2-aa5a-9a8df96106dc"
+    },
+    {
+      "match_id": "b4aecb14-d370-5a1e-8dde-601e7aa9c7fc",
+      "player_id": "74c9999a-ee6f-58e5-9e1e-1b46299f87de",
+      "kind": "Gol",
+      "minute": 12,
+      "id": "09b86c54-2c1f-586c-8df1-fda7e3981da7"
+    },
+    {
+      "match_id": "b4aecb14-d370-5a1e-8dde-601e7aa9c7fc",
+      "player_id": "049851fb-c808-5c23-8ee2-c5a24b50bc86",
+      "kind": "Assistência",
+      "minute": 12,
+      "id": "aecd78e5-86db-50bd-b365-82affa85a87e"
+    },
+    {
+      "match_id": "b4aecb14-d370-5a1e-8dde-601e7aa9c7fc",
+      "player_id": "049851fb-c808-5c23-8ee2-c5a24b50bc86",
+      "kind": "Gol",
+      "minute": 30,
+      "id": "63faa397-bd9f-540f-99d6-7d21f9e21b01"
+    },
+    {
+      "match_id": "b4aecb14-d370-5a1e-8dde-601e7aa9c7fc",
+      "player_id": "74c9999a-ee6f-58e5-9e1e-1b46299f87de",
+      "kind": "Assistência",
+      "minute": 30,
+      "id": "ba87b145-bf1f-5572-b7c6-aeadb71093a0"
+    },
+    {
+      "match_id": "b4aecb14-d370-5a1e-8dde-601e7aa9c7fc",
+      "player_id": "b0a7a75a-b15d-57d1-89fe-af5fca4a3dfd",
+      "kind": "Falta",
+      "minute": 32,
+      "id": "ab8825ad-5a88-5b7a-9757-e1392e2b7f0c"
+    },
+    {
+      "match_id": "b4aecb14-d370-5a1e-8dde-601e7aa9c7fc",
+      "player_id": "b0a7a75a-b15d-57d1-89fe-af5fca4a3dfd",
+      "kind": "Cartão Amarelo",
+      "minute": 32,
+      "id": "bfdf6690-8b91-5d26-a380-387e0ff03cff"
+    },
+    {
+      "match_id": "7c0cfe25-a6c7-5205-b532-4bf54ff5f2a3",
+      "player_id": "dcdef0c5-7147-5173-9b3b-440b098b9c12",
+      "kind": "Gol",
+      "minute": 12,
+      "id": "03f5421f-c901-5439-9551-1e0fbf69d91e"
+    },
+    {
+      "match_id": "7c0cfe25-a6c7-5205-b532-4bf54ff5f2a3",
+      "player_id": "75eee914-3bae-5d30-86b4-27d0150a1c98",
+      "kind": "Assistência",
+      "minute": 12,
+      "id": "c77772d9-d4eb-592e-aa8a-cdda56ead17d"
+    },
+    {
+      "match_id": "7c0cfe25-a6c7-5205-b532-4bf54ff5f2a3",
+      "player_id": "75eee914-3bae-5d30-86b4-27d0150a1c98",
+      "kind": "Gol",
+      "minute": 30,
+      "id": "945d8d93-07c6-5e20-978d-2b580263cf24"
+    },
+    {
+      "match_id": "7c0cfe25-a6c7-5205-b532-4bf54ff5f2a3",
+      "player_id": "dcdef0c5-7147-5173-9b3b-440b098b9c12",
+      "kind": "Assistência",
+      "minute": 30,
+      "id": "1c1ee03e-8366-5218-9377-be7a5ba79fa6"
+    },
+    {
+      "match_id": "7c0cfe25-a6c7-5205-b532-4bf54ff5f2a3",
+      "player_id": "b0a7a75a-b15d-57d1-89fe-af5fca4a3dfd",
+      "kind": "Falta",
+      "minute": 32,
+      "id": "65fd55b8-8dd8-5196-89b9-3fefa01da8d3"
+    },
+    {
+      "match_id": "7c0cfe25-a6c7-5205-b532-4bf54ff5f2a3",
+      "player_id": "b0a7a75a-b15d-57d1-89fe-af5fca4a3dfd",
+      "kind": "Cartão Amarelo",
+      "minute": 32,
+      "id": "253a2b61-b0db-5c3b-8752-5c5730238f6a"
+    },
+    {
+      "match_id": "580aaccd-b9fa-505a-be70-be3e845adb76",
+      "player_id": "436417d3-d433-5c12-bcbf-02193e37fc76",
+      "kind": "Gol",
+      "minute": 12,
+      "id": "9c999604-0ad8-517a-8a29-2cd668902f4f"
+    },
+    {
+      "match_id": "580aaccd-b9fa-505a-be70-be3e845adb76",
+      "player_id": "01ef8f1c-1a26-5cd5-b3f3-9ccdcfca3e94",
+      "kind": "Assistência",
+      "minute": 12,
+      "id": "e367edf3-6e15-5084-b04f-c1762dbe8601"
+    },
+    {
+      "match_id": "580aaccd-b9fa-505a-be70-be3e845adb76",
+      "player_id": "74c9999a-ee6f-58e5-9e1e-1b46299f87de",
+      "kind": "Gol",
+      "minute": 17,
+      "id": "048820e2-8977-5d25-bae0-a1d3e175586b"
+    },
+    {
+      "match_id": "580aaccd-b9fa-505a-be70-be3e845adb76",
+      "player_id": "049851fb-c808-5c23-8ee2-c5a24b50bc86",
+      "kind": "Assistência",
+      "minute": 17,
+      "id": "ce1b920e-69a9-5dbd-9ce4-715da57ca966"
+    },
+    {
+      "match_id": "580aaccd-b9fa-505a-be70-be3e845adb76",
+      "player_id": "30c5f3e6-8680-541a-a9a6-f635906be58a",
+      "kind": "Falta",
+      "minute": 32,
+      "id": "238273ca-7f95-5f24-9b6b-dcf749e1ed36"
+    },
+    {
+      "match_id": "580aaccd-b9fa-505a-be70-be3e845adb76",
+      "player_id": "30c5f3e6-8680-541a-a9a6-f635906be58a",
+      "kind": "Cartão Amarelo",
+      "minute": 32,
+      "id": "6deeb48d-0a88-55e4-a817-747d81f1b713"
+    },
+    {
+      "match_id": "edf19c09-5f94-54fb-8d6a-fb597b0c4f5d",
+      "player_id": "dcdef0c5-7147-5173-9b3b-440b098b9c12",
+      "kind": "Gol",
+      "minute": 12,
+      "id": "bc6f349e-1c79-545d-9901-fca6a74e7d83"
+    },
+    {
+      "match_id": "edf19c09-5f94-54fb-8d6a-fb597b0c4f5d",
+      "player_id": "75eee914-3bae-5d30-86b4-27d0150a1c98",
+      "kind": "Assistência",
+      "minute": 12,
+      "id": "899a53f9-b15c-5352-8889-275d0e40cfdc"
+    },
+    {
+      "match_id": "edf19c09-5f94-54fb-8d6a-fb597b0c4f5d",
+      "player_id": "75eee914-3bae-5d30-86b4-27d0150a1c98",
+      "kind": "Gol",
+      "minute": 30,
+      "id": "0355afe0-ff75-510c-b8e1-9eee285db1eb"
+    },
+    {
+      "match_id": "edf19c09-5f94-54fb-8d6a-fb597b0c4f5d",
+      "player_id": "dcdef0c5-7147-5173-9b3b-440b098b9c12",
+      "kind": "Assistência",
+      "minute": 30,
+      "id": "9204e70c-acba-581d-a37e-030d4fa328ac"
+    },
+    {
+      "match_id": "edf19c09-5f94-54fb-8d6a-fb597b0c4f5d",
+      "player_id": "74c9999a-ee6f-58e5-9e1e-1b46299f87de",
+      "kind": "Gol",
+      "minute": 17,
+      "id": "70770dc6-30d6-52b0-bab6-5143049cf882"
+    },
+    {
+      "match_id": "edf19c09-5f94-54fb-8d6a-fb597b0c4f5d",
+      "player_id": "049851fb-c808-5c23-8ee2-c5a24b50bc86",
+      "kind": "Assistência",
+      "minute": 17,
+      "id": "dc8c535e-45d7-5ac9-b172-7c4cc239b303"
+    },
+    {
+      "match_id": "edf19c09-5f94-54fb-8d6a-fb597b0c4f5d",
+      "player_id": "30c5f3e6-8680-541a-a9a6-f635906be58a",
+      "kind": "Falta",
+      "minute": 32,
+      "id": "1be432d5-48fa-5269-bbc9-1e39b8f0881e"
+    },
+    {
+      "match_id": "edf19c09-5f94-54fb-8d6a-fb597b0c4f5d",
+      "player_id": "30c5f3e6-8680-541a-a9a6-f635906be58a",
+      "kind": "Cartão Amarelo",
+      "minute": 32,
+      "id": "2c900958-cdda-5c5a-9bd4-780e987ae0fa"
+    },
+    {
+      "match_id": "583b4960-08d3-50e5-9e12-b395d046932e",
+      "player_id": "90d63e51-3b33-59f1-9783-f9542069cddc",
+      "kind": "Gol",
+      "minute": 12,
+      "id": "979be505-d76e-52e9-b82a-2ac7d6f0cdb7"
+    },
+    {
+      "match_id": "583b4960-08d3-50e5-9e12-b395d046932e",
+      "player_id": "a4555d31-7ae3-5dbe-8203-979b86a3fd1b",
+      "kind": "Assistência",
+      "minute": 12,
+      "id": "d21b4c21-2181-525b-bda2-d91e41d1866a"
+    },
+    {
+      "match_id": "583b4960-08d3-50e5-9e12-b395d046932e",
+      "player_id": "a4555d31-7ae3-5dbe-8203-979b86a3fd1b",
+      "kind": "Gol",
+      "minute": 30,
+      "id": "d670a555-876c-5874-9d2a-5d4cda09aa02"
+    },
+    {
+      "match_id": "583b4960-08d3-50e5-9e12-b395d046932e",
+      "player_id": "90d63e51-3b33-59f1-9783-f9542069cddc",
+      "kind": "Assistência",
+      "minute": 30,
+      "id": "2c0b86f7-ba47-5c7c-b110-3e1b59abb94e"
+    },
+    {
+      "match_id": "583b4960-08d3-50e5-9e12-b395d046932e",
+      "player_id": "90d63e51-3b33-59f1-9783-f9542069cddc",
+      "kind": "Gol",
+      "minute": 48,
+      "id": "bb7c04ca-d741-568d-a471-7b84653cfd58"
+    },
+    {
+      "match_id": "583b4960-08d3-50e5-9e12-b395d046932e",
+      "player_id": "a4555d31-7ae3-5dbe-8203-979b86a3fd1b",
+      "kind": "Assistência",
+      "minute": 48,
+      "id": "764e71d6-c9bc-5132-b435-1ab1f98fe2aa"
+    },
+    {
+      "match_id": "583b4960-08d3-50e5-9e12-b395d046932e",
+      "player_id": "e563b35d-62a8-51e9-bfb4-0511d1ce29bf",
+      "kind": "Gol",
+      "minute": 17,
+      "id": "01859690-669f-5cb9-839b-8dfdb4106138"
+    },
+    {
+      "match_id": "583b4960-08d3-50e5-9e12-b395d046932e",
+      "player_id": "707cba78-b473-581b-993f-2b9803d30f3d",
+      "kind": "Assistência",
+      "minute": 17,
+      "id": "6df4dc18-5427-54ec-9c91-b0c8cc1fb156"
+    },
+    {
+      "match_id": "583b4960-08d3-50e5-9e12-b395d046932e",
+      "player_id": "0ca0369e-e158-5ae5-9939-9428e0d0ae6c",
+      "kind": "Falta",
+      "minute": 32,
+      "id": "7cb25715-770c-5f8c-9ca9-cd5930b4ab52"
+    },
+    {
+      "match_id": "583b4960-08d3-50e5-9e12-b395d046932e",
+      "player_id": "0ca0369e-e158-5ae5-9939-9428e0d0ae6c",
+      "kind": "Cartão Amarelo",
+      "minute": 32,
+      "id": "6a5c535e-501f-5a74-855c-489bf9d99a15"
+    },
+    {
+      "match_id": "583b4960-08d3-50e5-9e12-b395d046932e",
+      "player_id": "cc31e839-81b8-521a-ae3f-ffe537e661ec",
+      "kind": "Cartão Vermelho",
+      "minute": 79,
+      "id": "6a41d024-f044-57d3-a3fb-5792712ff015"
+    },
+    {
+      "match_id": "ae86fffa-9827-5567-a1fa-0e32573fed22",
+      "player_id": "8d536cf2-3c79-5541-93a0-d325019f5d22",
+      "kind": "Gol",
+      "minute": 12,
+      "id": "3067d605-df5c-52a4-b29c-5be67b57f197"
+    },
+    {
+      "match_id": "ae86fffa-9827-5567-a1fa-0e32573fed22",
+      "player_id": "33ec86ef-0cbb-52c9-a844-ae88c777d577",
+      "kind": "Assistência",
+      "minute": 12,
+      "id": "a1e848bd-f457-57d2-8855-32d776d31f58"
+    },
+    {
+      "match_id": "ae86fffa-9827-5567-a1fa-0e32573fed22",
+      "player_id": "33ec86ef-0cbb-52c9-a844-ae88c777d577",
+      "kind": "Gol",
+      "minute": 30,
+      "id": "002ebf12-a303-527d-a5e2-af33cd6b76fd"
+    },
+    {
+      "match_id": "ae86fffa-9827-5567-a1fa-0e32573fed22",
+      "player_id": "8d536cf2-3c79-5541-93a0-d325019f5d22",
+      "kind": "Assistência",
+      "minute": 30,
+      "id": "15e543be-6011-5c1a-b3f2-0e8eb1b37b2e"
+    },
+    {
+      "match_id": "ae86fffa-9827-5567-a1fa-0e32573fed22",
+      "player_id": "f65b83cc-27b6-54b2-92ff-7478e27543a3",
+      "kind": "Falta",
+      "minute": 32,
+      "id": "6d424c67-63d6-5075-8e11-b9c1ce474788"
+    },
+    {
+      "match_id": "ae86fffa-9827-5567-a1fa-0e32573fed22",
+      "player_id": "f65b83cc-27b6-54b2-92ff-7478e27543a3",
+      "kind": "Cartão Amarelo",
+      "minute": 32,
+      "id": "9e7a3272-c6b0-5130-bdd1-bdd47e7715e9"
+    },
+    {
+      "match_id": "e38568f0-195c-5db3-ba32-5ea6cedd680f",
+      "player_id": "90d63e51-3b33-59f1-9783-f9542069cddc",
+      "kind": "Gol",
+      "minute": 12,
+      "id": "1ec79e7f-4acb-5894-9d7f-8c0aeed4626c"
+    },
+    {
+      "match_id": "e38568f0-195c-5db3-ba32-5ea6cedd680f",
+      "player_id": "a4555d31-7ae3-5dbe-8203-979b86a3fd1b",
+      "kind": "Assistência",
+      "minute": 12,
+      "id": "2db34598-2092-5667-859e-8c1a964692f0"
+    },
+    {
+      "match_id": "e38568f0-195c-5db3-ba32-5ea6cedd680f",
+      "player_id": "a4555d31-7ae3-5dbe-8203-979b86a3fd1b",
+      "kind": "Gol",
+      "minute": 30,
+      "id": "aacbfcd6-961c-5e89-b8fe-aee025b2e957"
+    },
+    {
+      "match_id": "e38568f0-195c-5db3-ba32-5ea6cedd680f",
+      "player_id": "90d63e51-3b33-59f1-9783-f9542069cddc",
+      "kind": "Assistência",
+      "minute": 30,
+      "id": "ff3fbc35-95d4-536d-9acd-30e631920efb"
+    },
+    {
+      "match_id": "e38568f0-195c-5db3-ba32-5ea6cedd680f",
+      "player_id": "f65b83cc-27b6-54b2-92ff-7478e27543a3",
+      "kind": "Falta",
+      "minute": 32,
+      "id": "4b27fb22-60db-58a6-adee-98c3227d340b"
+    },
+    {
+      "match_id": "e38568f0-195c-5db3-ba32-5ea6cedd680f",
+      "player_id": "f65b83cc-27b6-54b2-92ff-7478e27543a3",
+      "kind": "Cartão Amarelo",
+      "minute": 32,
+      "id": "220b3bf5-e780-524b-9c67-0fcb567e0d91"
+    },
+    {
+      "match_id": "060ac1f5-dcda-5996-9310-1e01d3ede117",
+      "player_id": "e563b35d-62a8-51e9-bfb4-0511d1ce29bf",
+      "kind": "Gol",
+      "minute": 12,
+      "id": "50069afa-5a03-5523-b92d-5867f550f024"
+    },
+    {
+      "match_id": "060ac1f5-dcda-5996-9310-1e01d3ede117",
+      "player_id": "707cba78-b473-581b-993f-2b9803d30f3d",
+      "kind": "Assistência",
+      "minute": 12,
+      "id": "2e14d4db-6682-5c0d-90ef-fc47630b8b91"
+    },
+    {
+      "match_id": "060ac1f5-dcda-5996-9310-1e01d3ede117",
+      "player_id": "8d536cf2-3c79-5541-93a0-d325019f5d22",
+      "kind": "Gol",
+      "minute": 17,
+      "id": "d46280ca-074a-5f8b-993e-751c41b2e39d"
+    },
+    {
+      "match_id": "060ac1f5-dcda-5996-9310-1e01d3ede117",
+      "player_id": "33ec86ef-0cbb-52c9-a844-ae88c777d577",
+      "kind": "Assistência",
+      "minute": 17,
+      "id": "c4c40f21-a08f-521b-be43-3096b58910b8"
+    },
+    {
+      "match_id": "060ac1f5-dcda-5996-9310-1e01d3ede117",
+      "player_id": "2faa64ac-e987-5977-b5e3-a9ae2f4b7a87",
+      "kind": "Falta",
+      "minute": 32,
+      "id": "86538121-4003-5654-b020-beafdbcd9c4d"
+    },
+    {
+      "match_id": "060ac1f5-dcda-5996-9310-1e01d3ede117",
+      "player_id": "2faa64ac-e987-5977-b5e3-a9ae2f4b7a87",
+      "kind": "Cartão Amarelo",
+      "minute": 32,
+      "id": "a99e264d-4c9f-53c4-82cd-79457b1bb564"
+    },
+    {
+      "match_id": "99ac69a7-c709-57fb-b8d8-1d0a2c66a3a7",
+      "player_id": "90d63e51-3b33-59f1-9783-f9542069cddc",
+      "kind": "Gol",
+      "minute": 12,
+      "id": "576489fd-53fd-5190-82eb-cf075077f221"
+    },
+    {
+      "match_id": "99ac69a7-c709-57fb-b8d8-1d0a2c66a3a7",
+      "player_id": "a4555d31-7ae3-5dbe-8203-979b86a3fd1b",
+      "kind": "Assistência",
+      "minute": 12,
+      "id": "2bd8de47-098d-5559-b43a-726b4eec4291"
+    },
+    {
+      "match_id": "99ac69a7-c709-57fb-b8d8-1d0a2c66a3a7",
+      "player_id": "a4555d31-7ae3-5dbe-8203-979b86a3fd1b",
+      "kind": "Gol",
+      "minute": 30,
+      "id": "a9e1e89f-7aac-5dda-bd10-3b4ee166fbb5"
+    },
+    {
+      "match_id": "99ac69a7-c709-57fb-b8d8-1d0a2c66a3a7",
+      "player_id": "90d63e51-3b33-59f1-9783-f9542069cddc",
+      "kind": "Assistência",
+      "minute": 30,
+      "id": "cedd9393-2c61-5d8d-8b8f-e9da913565b6"
+    },
+    {
+      "match_id": "99ac69a7-c709-57fb-b8d8-1d0a2c66a3a7",
+      "player_id": "8d536cf2-3c79-5541-93a0-d325019f5d22",
+      "kind": "Gol",
+      "minute": 17,
+      "id": "29786c5d-63ab-5cef-b079-285349579887"
+    },
+    {
+      "match_id": "99ac69a7-c709-57fb-b8d8-1d0a2c66a3a7",
+      "player_id": "33ec86ef-0cbb-52c9-a844-ae88c777d577",
+      "kind": "Assistência",
+      "minute": 17,
+      "id": "8bc92464-de76-5f39-9b9e-f1f84d52b4bd"
+    },
+    {
+      "match_id": "99ac69a7-c709-57fb-b8d8-1d0a2c66a3a7",
+      "player_id": "2faa64ac-e987-5977-b5e3-a9ae2f4b7a87",
+      "kind": "Falta",
+      "minute": 32,
+      "id": "d7c34705-6f09-5589-b262-f0ad7cc471c4"
+    },
+    {
+      "match_id": "99ac69a7-c709-57fb-b8d8-1d0a2c66a3a7",
+      "player_id": "2faa64ac-e987-5977-b5e3-a9ae2f4b7a87",
+      "kind": "Cartão Amarelo",
+      "minute": 32,
+      "id": "8a682585-4b0f-5e12-a8dd-6cd6e79c1020"
+    }
+  ],
+  "banners": [
+    {
+      "name": "Vetor Sports",
+      "tier": "Master",
+      "image": "assets/hero.jpg",
+      "url": "https://example.org",
+      "active": true,
+      "id": "cc46bd8f-4624-5a4a-b952-d3690bdf06f8"
+    },
+    {
+      "name": "Liga do Esporte",
+      "tier": "Master",
+      "image": "assets/hero.jpg",
+      "url": "https://example.org",
+      "active": true,
+      "id": "ec4aa2f3-7b55-5e7d-8f9b-83cdf5181848"
+    },
+    {
+      "name": "Estação Esportiva",
+      "tier": "Intermediário",
+      "image": "assets/silver.jpg",
+      "url": "https://example.org",
+      "active": true,
+      "id": "f088ff6a-bc55-5432-882b-e8234bf84a29"
+    },
+    {
+      "name": "Campo Forte",
+      "tier": "Apoio",
+      "image": "assets/support-0.svg",
+      "url": "https://example.org",
+      "active": true,
+      "id": "284af432-337b-5eca-aa0d-dbefe98a32a3"
+    },
+    {
+      "name": "Oficina 90",
+      "tier": "Apoio",
+      "image": "assets/support-1.svg",
+      "url": "https://example.org",
+      "active": true,
+      "id": "b09a942c-32e7-523b-b62e-40d4ee42341b"
+    },
+    {
+      "name": "Rota Sport",
+      "tier": "Apoio",
+      "image": "assets/support-2.svg",
+      "url": "https://example.org",
+      "active": true,
+      "id": "4b95f8bd-78bf-5ee9-8975-aafb2f393082"
+    },
+    {
+      "name": "Casa do Atleta",
+      "tier": "Apoio",
+      "image": "assets/support-3.svg",
+      "url": "https://example.org",
+      "active": true,
+      "id": "3a031b9a-f34a-56a0-ab31-86c293c686c8"
+    }
+  ],
+  "notices": [
+    {
+      "title": "Regulamento do campeonato",
+      "body": "Confira os critérios de classificação e as regras de disciplina da temporada.",
+      "url": "regulamento.html",
+      "id": "e7604450-0b34-5721-8590-046a5a56b69f"
+    },
+    {
+      "title": "Rodada 3 confirmada",
+      "body": "Os horários e campos das partidas estão disponíveis na central de jogos.",
+      "url": "",
+      "id": "dfe4d0f6-141f-5a99-aa2a-be4e1cb912f9"
+    }
+  ]
+}
